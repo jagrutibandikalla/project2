@@ -1,0 +1,6 @@
+povt:                 
+live server-5500
+angular-4200
+react-3000
+mysql-3306
+backend-8800

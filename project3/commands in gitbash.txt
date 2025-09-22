@@ -1,0 +1,28 @@
+commands in gitbash:
+mkdir (used to create a folder name)
+cd (used to get into the folder)
+touch (used to create new empty file)
+cd ..(used to go back from the current folder or go to the current folder)
+ls(used too check the files that are present in a folder)
+pwd(used to see the current path)
+mv(used to move the text)
+rm(used to delete the text)
+cp(used to copy a file)
+rm -r(used to delete a folder and its commands)
+cat(used to display contents of a file)
+ls -ll(used to check all files)
+echo hello(used to print text to the screen)
+x-execute
+chmod-used to change privilages
+
+
+things based on colours:
+white-file
+blue-folder
+green-software
+
+rm(to delete files)
+rm -r(used to delete folders with data)
+rm -ri(suggestions)
+rm -rf(force to delete)
+rmdir(empty folder)

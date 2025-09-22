@@ -1,0 +1,16 @@
+git and github:
+-it is an open source platform which is used to save the projects and control the versions.
+in order to create new repository go to GitHub on the right side there will be a profile pic, click on it there you can see your repositories,click on it onn th right side there wil be a burden with name 'NEW' twhen you click on it, it will open a popup there u need to mention repositary name which indicates project name and tere will be a another section with name 'descripition'in there u need to provide project related data.after that there will be an option with name visbility with an option public and private. There will be an option we need to create repository
+- in order to change visibilty in the github in middle section go to the settings and croll down u can see an option  with name 'viibilty'
+git bash:
+it is an platform whch is used to connect github by using command line
+Commands:
+touch filename-which is used to create files
+Gi emailwe need to provide the email which is used to create github
+Git init:which is used to ccreate empty respositary/projct whichis used to check wehther the files are added to git or not
+Git add filename:which is used to add particulr/single file
+Git add dot:we use this to add  multiple files
+Git commit -m "Message":which is used to add tags and upates
+Git remote add origin url:which is used to send the data into the particular repositary
+GIt push -u origin  push:which is used to represent the data that is present in the brackets
+Git clone: todupilicate/cloe somones repositary

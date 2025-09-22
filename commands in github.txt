@@ -1,0 +1,8 @@
+git branch(it is used to check the GitHub branches)
+git branch branch name(used to create  the branches)
+git merge merge name(used to merge the branches)&(it is used to transfer the data from one branch to another)
+git branch -d branch name(used to delete the branches)
+git push -u origin --delete branch name(used to delete the branches in GitHub)
+git log(used to find previous commits)
+git pull(used to pull the data from our own repository)
+git clown(used to pull the data from another persons repository)

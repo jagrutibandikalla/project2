@@ -1,0 +1,10 @@
+Restapi:
+1.restapi is used to transfer the data between two platforms                                  *Backend always runs on crud operations
+2.restapi has concept named layers/packages.
+there are four packages
+- Models:creating a table about the data given
+-we use crud operations
+c-create(post)
+r-write/read(get)
+u-update(put)
+d-delete(del)

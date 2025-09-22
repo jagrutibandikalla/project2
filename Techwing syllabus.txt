@@ -1,0 +1,16 @@
+JAVA FULL STACK:
+FRONTEND:              DATABASE:               BACKEND:             
+1.html                 1.My sql                1.Jsp               
+2.css                  2.Oracle                2.Jst               
+3.js                   3.Mongodb               3.servel+  
+4.bootstrap            4.Firebase              4.Jdbc
+5.tailwindness         5.Vercel                5.hibernate
+6.Angular                                      6.restapi
+7.react                                        7.Jpa                                                                                                                   
+8.react native                                 8.spring mvc
+9.git                                          9.spring security
+10.github                                      10.junit
+11.linux                                       11.coreja
+12.gitbash   
+website=frontend+backend+database                       
+webpages=only frontend
